@@ -1,0 +1,12 @@
+# E2EE File Encryption Demo - Python Dependencies
+
+# Core cryptography library
+# Provides AES-GCM, X25519, and other primitives
+cryptography>=41.0.0
+
+# Optional: For development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
